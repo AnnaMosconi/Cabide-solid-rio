@@ -1,0 +1,522 @@
+/* ==========================================================================
+   CONFIGURAÇÕES GERAIS (DARK MODE INTEGRADO)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #08040c; /* Preto profundo */
+    color: #e2ded5; /* Branco quebrado (confortável para leitura) */
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Textos com degradê */
+.gradient-text {
+    background: linear-gradient(45deg, #a855f7, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+span {
+    color: #a855f7; /* Roxo principal */
+}
+
+/* ==========================================================================
+   CABEÇALHO NEOMÓRFICO
+   ========================================================================== */
+header {
+    background-color: rgba(13, 8, 22, 0.85);
+    backdrop-filter: blur(12px); /* Efeito de vidro escuro */
+    border-bottom: 1px solid #221435;
+    padding: 1.2rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: #fff;
+}
+
+header .logo span {
+    color: #a855f7;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+header nav a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #c084fc;
+}
+
+.btn-nav-donate {
+    background: #a855f7;
+    color: #fff;
+    text-decoration: none;
+    padding: 0.6rem 1.4rem;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.3);
+}
+
+.btn-nav-donate:hover {
+    background: #9333ea;
+    box-shadow: 0 6px 20px rgba(168, 85, 247, 0.5);
+    transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   SEÇÃO HERO (ABERTURA DO SITE)
+   ========================================================================== */
+.hero {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 2rem;
+    background: radial-gradient(circle at top, #25103c 0%, #08040c 60%);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    color: #fff;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    color: #94a3b8;
+    margin-bottom: 2.5rem;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+/* Botões Modernos */
+.btn-primary {
+    background: linear-gradient(135deg, #a855f7 0%, #7e22ce 100%);
+    color: white;
+    text-decoration: none;
+    padding: 1rem 2.5rem;
+    border-radius: 8px;
+    font-weight: 700;
+    box-shadow: 0 4px 20px rgba(168, 85, 247, 0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(168, 85, 247, 0.6);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #fff;
+    text-decoration: none;
+    padding: 1rem 2.5rem;
+    border-radius: 8px;
+    font-weight: 700;
+    border: 2px solid #3b225c;
+    transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+    background: #190d28;
+    border-color: #a855f7;
+}
+
+/* ==========================================================================
+   SEÇÕES GERAIS E CONTEÚDO
+   ========================================================================== */
+section {
+    max-width: 1100px;
+    margin: 5rem auto;
+    padding: 0 2rem;
+}
+
+section h2 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+/* Grid de Cards da seção Como Funciona */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.card {
+    background: #120c1e;
+    border: 1px solid #221435;
+    padding: 2.5rem 2rem;
+    border-radius: 16px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #a855f7;
+}
+
+.card-icon {
+    background: #25143a;
+    color: #c084fc;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+.card h3 {
+    font-size: 1.4rem;
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+.card p {
+    color: #94a3b8;
+}
+
+/* Listagem de pontos de coleta inovadora */
+.coleta-list {
+    list-style: none;
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.coleta-list li {
+    background: linear-gradient(90deg, #120c1e 0%, #09050f 100%);
+    border-left: 4px solid #a855f7;
+    padding: 1.2rem;
+    border-radius: 0 12px 12px 0;
+    color: #cbd5e1;
+}
+
+.coleta-list strong {
+    color: #fff;
+}
+
+/* ==========================================================================
+   FORMULÁRIO DE DOAÇÃO ESTILIZADO
+   ========================================================================== */
+.form-container {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.form-card {
+    background: #120c1e;
+    border: 1px solid #221435;
+    width: 100%;
+    max-width: 700px;
+    border-radius: 24px;
+    padding: 3rem;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    margin: 0;
+}
+
+.form-card h2 {
+    text-align: center;
+}
+
+.form-card p {
+    text-align: center;
+    color: #94a3b8;
+    margin-bottom: 2.5rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.input-row {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+form label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #c084fc;
+}
+
+form input, form select {
+    background: #08040c;
+    border: 1px solid #221435;
+    padding: 1rem;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+form input:focus, form select:focus {
+    outline: none;
+    border-color: #a855f7;
+    box-shadow: 0 0 10px rgba(168, 85, 247, 0.2);
+}
+
+.btn-submit {
+    background: linear-gradient(90deg, #a855f7, #ec4899);
+    color: white;
+    border: none;
+    padding: 1.2rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* ==========================================================================
+   RODAPÉ
+   ========================================================================== */
+footer {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: #64748b;
+    font-size: 0.9rem;
+    border-top: 1px solid #120c1e;
+    margin-top: 8rem;
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE COMPLETA
+   ========================================================================== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+    header nav ul {
+        gap: 1rem;
+    }
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+    .hero-buttons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .input-row {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .form-card {
+        padding: 1.5rem;
+    }
+}
+
+/* ==========================================================================
+   ESTILOS NOVOS: CONTADORES DE IMPACTO
+   ========================================================================== */
+.impact-section {
+    margin-top: -2rem;
+    margin-bottom: 4rem;
+}
+
+.counter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.counter-card {
+    background: linear-gradient(135deg, #120c1e 0%, #1a0033 100%);
+    border: 1px solid #33145a;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.counter-card h2 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(45deg, #c084fc, #e040fb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.counter-card p {
+    font-size: 1rem;
+    color: #94a3b8;
+    margin: 0;
+}
+
+/* ==========================================================================
+   ESTILOS NOVOS: VITRINE VIRTUAL
+   ========================================================================== */
+.vitrine-section {
+    background: #0d0614;
+    padding: 3rem 2rem;
+    border-radius: 24px;
+    border: 1px solid #1c0e2b;
+}
+
+.section-subtitle {
+    color: #94a3b8;
+    margin-top: -1rem;
+    margin-bottom: 2.5rem;
+}
+
+.vitrine-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.product-card {
+    background: #160d25;
+    border: 1px solid #2d164d;
+    padding: 2rem 1.5rem;
+    border-radius: 16px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    border-color: #a855f7;
+}
+
+/* Etiquetas de Status (Disponível / Retirado) */
+.badge-status {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    padding: 0.3rem 0.8rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 50px;
+}
+
+.badge-status.disponivel {
+    background: rgba(168, 85, 247, 0.2);
+    color: #e040fb;
+    border: 1px solid rgba(168, 85, 247, 0.4);
+}
+
+.badge-status.retirado {
+    background: rgba(255, 255, 255, 0.05);
+    color: #64748b;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.product-card h3 {
+    font-size: 1.3rem;
+    color: #fff;
+    margin-bottom: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+.product-card .info {
+    font-size: 0.95rem;
+    color: #cbd5e1;
+    margin-bottom: 0.5rem;
+}
+
+.product-card .info strong {
+    color: #a855f7;
+}
+
+/* Botão da Vitrine */
+.btn-product {
+    display: block;
+    text-align: center;
+    background: #25143a;
+    color: #fff;
+    border: 1px solid #4a2380;
+    text-decoration: none;
+    padding: 0.8rem;
+    border-radius: 8px;
+    font-weight: 600;
+    margin-top: 1.5rem;
+    transition: all 0.2s;
+}
+
+.btn-product:not(.disabled):hover {
+    background: linear-gradient(135deg, #a855f7 0%, #7e22ce 100%);
+    border-color: transparent;
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
+}
+
+/* Estado Indisponível */
+.text-muted {
+    opacity: 0.5;
+}
+
+.btn-product.disabled {
+    background: #120c1e;
+    border-color: #221435;
+    color: #475569;
+    cursor: not-allowed;
+}

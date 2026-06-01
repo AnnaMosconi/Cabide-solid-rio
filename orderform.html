@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitar Uniforme | Cabide Solidário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">Cabide<span>Solidário</span></a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Voltar para a Home</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="form-container">
+        <section class="form-card">
+            <h2>Solicitar Peça <span>Gratuitamente</span></h2>
+            <p>Preencha os dados abaixo. Um código de retirada será gerado para que você possa retirar o uniforme na escola indicada.</p>
+            
+            <form action="#" method="post" onsubmit="alert('Código de Reserva Gerado: CS-2026-X9\nApresente este código na secretaria da escola indicada para retirar seu uniforme.'); return true;">
+                <div class="input-group">
+                    <label for="parent-name">Nome do Responsável / Aluno</label>
+                    <input type="text" id="parent-name" placeholder="Ex: João dos Santos" required>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="order-phone">WhatsApp de Contato</label>
+                        <input type="tel" id="order-phone" placeholder="(44) 99999-0000" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="item-needed">Peça que deseja retirar</label>
+                        <input type="text" id="item-needed" placeholder="Ex: Camiseta M" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="target-school">Em qual escola o item está localizado?</label>
+                    <select id="target-school" required>
+                        <option value="" disabled selected>Selecione o local indicado na vitrine</option>
+                        <option value="Marechal Rondon">Colégio Marechal Rondon</option>
+                        <option value="Antonio Teodoro de Oliveira">Colégio Antonio Teodoro de Oliveira</option>
+                        <option value="Colégio Estadual">Colégio Estadual</option>
+                        <option value="Colégio cívico militar Polo">Colégio Cívico Militar Polo</option>   
+                        <option value="Dom Bosco">Escola Dom Bosco</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-submit" style="background: linear-gradient(90deg, #9c27b0, #6200ea);">Gerar Código de Retirada</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

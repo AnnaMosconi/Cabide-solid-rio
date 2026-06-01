@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Doação | Cabide Solidário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">Cabide<span>Solidário</span></a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Voltar para a Home</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="form-container">
+        <section class="form-card">
+            <h2>Cadastrar Doação de <span>Uniforme</span></h2>
+            <p>Insira os dados da peça para ajudar a rastrearmos e organizarmos os estoques nos pontos de coleta.</p>
+            
+            <form action="#" method="post">
+                <div class="input-group">
+                    <label for="name">Seu Nome Completo</label>
+                    <input type="text" id="name" name="name" placeholder="Ex: Maria Silva" required>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="maria@email.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="phone">WhatsApp</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(44) 99999-9999" required>
+                    </div>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="size">Tamanho da Peça</label>
+                        <input type="text" id="size" name="size" placeholder="Ex: Tam 10, M, G" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="condition">Condição do Uniforme</label>
+                        <select id="condition" name="condition" required>
+                            <option value="" disabled selected>Selecione</option>
+                            <option value="novo">Novo (Nunca usado)</option>
+                            <option value="usado-bom">Usado em bom estado</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="type">Onde vai deixar a doação? (Ponto de Coleta)</label>
+                    <select id="type" name="type" required>
+                        <option value="" disabled selected>Selecione a instituição escola mais próxima</option>
+                        <option value="Marechal Rondon">Colégio Marechal Rondon</option>
+                        <option value="Antonio Teodoro de Oliveira">Colégio Antonio Teodoro de Oliveira</option>
+                        <option value="Colégio Estadual">Colégio Estadual</option>
+                        <option value="Colégio cívico militar Polo">Colégio Cívico Militar Polo</option>   
+                        <option value="Dom Bosco">Escola Dom Bosco</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-submit">Concluir Doação</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
